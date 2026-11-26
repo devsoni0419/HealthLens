@@ -126,8 +126,8 @@ HealthLens/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/healthlens-ai.git
-cd healthlens-ai
+git clone https://github.com/devsoni0419/HealthLens.git
+cd HealthLens
 ```
 
 ---
